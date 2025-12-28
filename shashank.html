@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A fun and interactive number guessing game. Guess the number between 1 and 100!">
+    <title>Guess the Number Game</title>
+    <link rel="stylesheet" href="shashank.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Guess the Number 🎯</h1>
+    <p>I am thinking of a number between <strong>1 and 100</strong></p>
+    <p style="font-size: 0.9em; color: #888;">You have <strong>10 attempts</strong> to guess correctly!</p>
+
+    <input type="number" id="guessInput" placeholder="Enter your guess (1-100)" min="1" max="100" autofocus>
+    <button onclick="checkGuess()">Guess</button>
+
+    <p id="message"></p>
+    <p id="attempts"></p>
+
+    <button class="reset" onclick="resetGame()">🔄 Restart Game</button>
+</div>
+
+<script src="shashank.js"></script>
+</body>
+</html>
